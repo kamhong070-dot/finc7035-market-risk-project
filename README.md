@@ -1,7 +1,6 @@
 # Market-Risk Toolkit — EWMA Volatility, Stock–Bond Correlation, VaR & Expected Shortfall
 
 **FINC7035 Financial Risk Management · Personal Project · AY 2026/27, Semester 1**
-**Author:** anonymous (student ID withheld)
 
 A fully reproducible market-risk analysis of a long S&P 500 equity book, viewed through the lens of an
 asset-management firm. Using 21 years of daily data (2005-01-03 → 2025-12-30, 5,282 observations), the
