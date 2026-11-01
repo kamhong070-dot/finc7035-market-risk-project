@@ -1,0 +1,41 @@
+{
+  "perspective": "Asset Management \u2014 long S&P 500 equity book",
+  "data_range": [
+    "2005-01-03",
+    "2025-12-30"
+  ],
+  "n_obs": 5282,
+  "lambda": 0.94,
+  "ewma_half_life_days": 11.2,
+  "task1_ewma_ann_vol_2018_2025": {
+    "min": 0.0586,
+    "max": 0.8483,
+    "mean": 0.1686,
+    "latest": 0.1075,
+    "max_date": "2020-03-25",
+    "min_date": "2018-10-04"
+  },
+  "task2_roll_corr": {
+    "mean_2018_2025": -0.1504,
+    "mean_full_sample": -0.274,
+    "min": -0.5724,
+    "min_date": "2020-03-10",
+    "max": 0.3072,
+    "max_date": "2024-07-05"
+  },
+  "task3_VaR_ES_2018_2025": {
+    "mean_VaR99": 0.035811,
+    "latest_VaR99": 0.029937,
+    "max_VaR99": 0.053222,
+    "max_VaR99_date": "2020-06-12",
+    "mean_ES99": 0.047828,
+    "latest_ES99": 0.04136,
+    "backtest_days": 2010,
+    "exceptions": 29,
+    "breach_rate_pct": 1.443,
+    "expected_exceptions_1pct": 20.1,
+    "mean_VaR_usd_on_1bn": 35810815,
+    "mean_ES_usd_on_1bn": 47828236,
+    "max_VaR_usd_on_1bn": 53222272
+  }
+}

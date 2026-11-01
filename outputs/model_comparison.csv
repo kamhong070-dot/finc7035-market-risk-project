@@ -1,0 +1,4 @@
+engine,backtest_days,exceptions,breach_rate_pct,expected,kupiec_LR,kupiec_p,independence_LR,independence_p,cc_LR,cc_p
+Historical simulation,2010,29,1.443,20.1,3.5,0.0613,11.84,0.0006,15.34,0.0005
+EWMA-normal,2010,51,2.537,20.1,33.66,0.0,1.75,0.1857,35.41,0.0
+Volatility-scaled HS,2010,20,0.995,20.1,0.0,0.9821,5.97,0.0146,5.97,0.0506
