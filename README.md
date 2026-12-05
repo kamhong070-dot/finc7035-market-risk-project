@@ -70,7 +70,7 @@ Or run everything with `make all`. The full walk-through — every table number 
 assertions against the submitted memo — is in
 [`notebooks/personal_project_calculations.ipynb`](notebooks/personal_project_calculations.ipynb).
 
-## Method in one paragraph
+## Method
 
 Equity prices are converted to **log returns**; yields and the high-yield spread are converted to
 **first differences in basis points** (never percentage returns). Volatility is estimated with the
